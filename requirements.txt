@@ -1,0 +1,10 @@
+streamlit
+yfinance
+pandas
+numpy
+matplotlib
+certifi
+requests
+lxml
+beautifulsoup4
+html5lib
